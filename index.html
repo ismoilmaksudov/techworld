@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova - Your Daily Byte of Innovation</title>
+    <!-- Google Fonts - Orbitron -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles to ensure Orbitron is applied */
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background-color: #000; /* Black background */
+            color: #fff; /* White text */
+        }
+        /* Overriding Tailwind's default font for specific elements if needed */
+        .font-orbitron {
+            font-family: 'Orbitron', sans-serif;
+        }
+    </style>
+</head>
+<body class="font-orbitron bg-black text-white">
+    <!-- Header Section -->
+    <header class="bg-black text-white py-4 shadow-md">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+            <!-- Site Logo/Title -->
+            <div class="text-3xl font-bold text-white mb-4 md:mb-0">
+                <a href="#" class="hover:text-gray-400 transition-colors duration-300">BloomTech</a>
+            </div>
+
+            <!-- Navigation -->
+            <nav>
+                <ul class="flex flex-wrap justify-center md:justify-end space-x-4 md:space-x-6 text-sm sm:text-base">
+                    <li><a href="#" class="hover:text-gray-400 transition-colors duration-300 px-2 py-1 rounded-md">Startups</a></li>
+                    <li><a href="#" class="hover:text-gray-400 transition-colors duration-300 px-2 py-1 rounded-md">AI & ML</a></li>
+                    <li><a href="#" class="hover:text-gray-400 transition-colors duration-300 px-2 py-1 rounded-md">Cryptocurrency</a></li>
+                    <li><a href="#" class="hover:text-gray-400 transition-colors duration-300 px-2 py-1 rounded-md">Gadgets</a></li>
+                    <li><a href="#" class="hover:text-gray-400 transition-colors duration-300 px-2 py-1 rounded-md">Venture Capital</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Featured Article Section -->
+        <section class="mb-12">
+            <h2 class="text-4xl font-bold mb-6 text-center md:text-left">Latest Breakthroughs</h2>
+            <div class="flex flex-col md:flex-row gap-8">
+                <!-- Large Featured Article -->
+                <div class="w-full md:w-2/3 bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/1200x600/1a1a1a/cccccc?text=Quantum+Computing" alt="Featured Article Image" class="w-full h-64 object-cover object-center">
+                    <div class="p-6">
+                        <h3 class="text-3xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Quantum Computing Achieves Unprecedented Processing Speeds</a></h3>
+                        <p class="text-gray-300 text-sm mb-4">A groundbreaking development in quantum computing promises to revolutionize data processing and artificial intelligence as scientists demonstrate a new algorithm capable of solving complex problems in mere seconds.</p>
+                        <div class="flex items-center text-gray-500 text-xs">
+                            <span>By Alex Techwriter</span>
+                            <span class="mx-2">&bull;</span>
+                            <span>June 21, 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small Featured Articles Grid -->
+                <div class="w-full md:w-1/3 grid grid-cols-1 gap-8">
+                    <!-- Small Article 1 -->
+                    <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                        <img src="https://placehold.co/600x300/1a1a1a/cccccc?text=AI+Ethics" alt="Small Article Image" class="w-full h-40 object-cover object-center">
+                        <div class="p-4">
+                            <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">AI Ethics Debates Intensify Amidst New Facial Recognition Tech</a></h4>
+                            <p class="text-gray-300 text-xs">New developments in facial recognition spark privacy concerns globally.</p>
+                        </div>
+                    </div>
+                    <!-- Small Article 2 -->
+                    <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                        <img src="https://placehold.co/600x300/1a1a1a/cccccc?text=Space+Exploration" alt="Small Article Image" class="w-full h-40 object-cover object-center">
+                        <div class="p-4">
+                            <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Private Sector Drives Next-Gen Space Exploration Ventures</a></h4>
+                            <p class="text-gray-300 text-xs">Commercial space flight and resource extraction gains momentum.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest News Section -->
+        <section class="mb-12">
+            <h2 class="text-4xl font-bold mb-6 text-center md:text-left">Latest News</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Latest News Article Card 1 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/400x250/1a1a1a/cccccc?text=5G+Rollout" alt="Article Image" class="w-full h-40 object-cover object-center">
+                    <div class="p-4">
+                        <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Global 5G Rollout Accelerates, Promising Transformative Connectivity</a></h4>
+                        <p class="text-gray-300 text-xs"><span>By tech_guru</span> &bull; <span>June 20, 2025</span> &bull; <span class="text-gray-500">Telecommunications</span></p>
+                    </div>
+                </div>
+                <!-- Latest News Article Card 2 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/400x250/1a1a1a/cccccc?text=Blockchain+Gaming" alt="Article Image" class="w-full h-40 object-cover object-center">
+                    <div class="p-4">
+                        <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Blockchain Gaming Sector Sees Massive Investment Influx</a></h4>
+                        <p class="text-gray-300 text-xs"><span>By gamer_dev</span> &bull; <span>June 19, 2025</span> &bull; <span class="text-gray-500">Blockchain</span></p>
+                    </div>
+                </div>
+                <!-- Latest News Article Card 3 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/400x250/1a1a1a/cccccc?text=Robotics+Automation" alt="Article Image" class="w-full h-40 object-cover object-center">
+                    <div class="p-4">
+                        <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Advanced Robotics Push Boundaries in Industrial Automation</a></h4>
+                        <p class="text-gray-300 text-xs"><span>By robo_expert</span> &bull; <span>June 18, 2025</span> &bull; <span class="text-gray-500">Robotics</span></p>
+                    </div>
+                </div>
+                <!-- Latest News Article Card 4 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/400x250/1a1a1a/cccccc?text=Sustainable+Energy" alt="Article Image" class="w-full h-40 object-cover object-center">
+                    <div class="p-4">
+                        <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Breakthroughs in Fusion Energy Ignite Hopes for Clean Power</a></h4>
+                        <p class="text-gray-300 text-xs"><span>By energy_futurist</span> &bull; <span>June 17, 2025</span> &bull; <span class="text-gray-500">Sustainable Energy</span></p>
+                    </div>
+                </div>
+                <!-- Latest News Article Card 5 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/400x250/1a1a1a/cccccc?text=Health+AI" alt="Article Image" class="w-full h-40 object-cover object-center">
+                    <div class="p-4">
+                        <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">AI-Powered Diagnostics Revolutionize Early Disease Detection</a></h4>
+                        <p class="text-gray-300 text-xs"><span>By med_tech</span> &bull; <span>June 16, 2025</span> &bull; <span class="text-gray-500">Health AI</span></p>
+                    </div>
+                </div>
+                <!-- Latest News Article Card 6 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/400x250/1a1a1a/cccccc?text=Fintech+Disruption" alt="Article Image" class="w-full h-40 object-cover object-center">
+                    <div class="p-4">
+                        <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Fintech Startups Challenge Traditional Banking Models Globally</a></h4>
+                        <p class="text-gray-300 text-xs"><span>By finance_wiz</span> &bull; <span>June 15, 2025</span> &bull; <span class="text-gray-500">Fintech</span></p>
+                    </div>
+                </div>
+                <!-- Latest News Article Card 7 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/400x250/1a1a1a/cccccc?text=Cybersecurity+Trends" alt="Article Image" class="w-full h-40 object-cover object-center">
+                    <div class="p-4">
+                        <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Emerging Cybersecurity Threats Demand Proactive Defense Strategies</a></h4>
+                        <p class="text-gray-300 text-xs"><span>By cyber_shield</span> &bull; <span>June 14, 2025</span> &bull; <span class="text-gray-500">Cybersecurity</span></p>
+                    </div>
+                </div>
+                <!-- Latest News Article Card 8 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/400x250/1a1a1a/cccccc?text=VR+Developments" alt="Article Image" class="w-full h-40 object-cover object-center">
+                    <div class="p-4">
+                        <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Virtual Reality Headsets See Record Sales and Content Growth</a></h4>
+                        <p class="text-gray-300 text-xs"><span>By vr_visionary</span> &bull; <span>June 13, 2025</span> &bull; <span class="text-gray-500">Virtual Reality</span></p>
+                    </div>
+                </div>
+                <!-- Latest News Article Card 9 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/400x250/1a1a1a/cccccc?text=Space+Tourism" alt="Article Image" class="w-full h-40 object-cover object-center">
+                    <div class="p-4">
+                        <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Space Tourism Market Poised for Exponential Growth by 2030</a></h4>
+                        <p class="text-gray-300 text-xs"><span>By cosmos_explorer</span> &bull; <span>June 12, 2025</span> &bull; <span class="text-gray-500">Space Exploration</span></p>
+                    </div>
+                </div>
+                <!-- Latest News Article Card 10 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/400x250/1a1a1a/cccccc?text=Quantum+AI" alt="Article Image" class="w-full h-40 object-cover object-center">
+                    <div class="p-4">
+                        <h4 class="text-xl font-bold mb-2 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Quantum AI Research Unlocks New Possibilities in Drug Discovery</a></h4>
+                        <p class="text-gray-300 text-xs"><span>By quantum_phd</span> &bull; <span>June 11, 2025</span> &bull; <span class="text-gray-500">AI & ML</span></p>
+                    </div>
+                </div>
+            </div>
+            <!-- Next Button -->
+            <div class="flex justify-center mt-8">
+                <button class="bg-gray-800 hover:bg-gray-700 text-white font-bold py-3 px-6 rounded-lg transition-colors duration-300 shadow-md border border-gray-600">
+                    Next Page &rarr;
+                </button>
+            </div>
+        </section>
+
+        <!-- General Articles Grid -->
+        <section class="mb-12">
+            <h2 class="text-4xl font-bold mb-6 text-center md:text-left">More Articles</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Article Card 1 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/600x400/1a1a1a/cccccc?text=Startup+Funding" alt="Article Image" class="w-full h-48 object-cover object-center">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Series B Funding Rounds Surge in Sustainable Tech Startups</a></h3>
+                        <p class="text-gray-300 text-sm mb-4">Investors are pouring capital into companies focused on renewable energy and eco-friendly solutions, signaling a shift in venture capital priorities.</p>
+                        <div class="flex items-center text-gray-500 text-xs">
+                            <span>By Jane Doe</span>
+                            <span class="mx-2">&bull;</span>
+                            <span>June 20, 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article Card 2 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/600x400/1a1a1a/cccccc?text=Cybersecurity+Threats" alt="Article Image" class="w-full h-48 object-cover object-center">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">New Strain of Malware Targets Cloud Infrastructure</a></h3>
+                        <p class="text-gray-300 text-sm mb-4">Cybersecurity experts warn about a sophisticated new threat designed to compromise cloud-based systems, urging immediate security updates.</p>
+                        <div class="flex items-center text-gray-500 text-xs">
+                            <span>By John Smith</span>
+                            <span class="mx-2">&bull;</span>
+                            <span>June 19, 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article Card 3 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/600x400/1a1a1a/cccccc?text=AR+Innovation" alt="Article Image" class="w-full h-48 object-cover object-center">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Augmented Reality Glasses Nearing Mainstream Adoption</a></h3>
+                        <p class="text-gray-300 text-sm mb-4">Next-generation AR eyewear promises seamless integration into daily life with enhanced display and processing capabilities.</p>
+                        <div class="flex items-center text-gray-500 text-xs">
+                            <span>By Emily White</span>
+                            <span class="mx-2">&bull;</span>
+                            <span>June 18, 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article Card 4 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/600x400/1a1a1a/cccccc?text=Web3+Decentralization" alt="Article Image" class="w-full h-48 object-cover object-center">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Web3 Decentralization: The Future of Internet Governance?</a></h3>
+                        <p class="text-gray-300 text-sm mb-4">Exploring the potential of decentralized autonomous organizations (DAOs) and blockchain technology to reshape online communities.</p>
+                        <div class="flex items-center text-gray-500 text-xs">
+                            <span>By Chris Green</span>
+                            <span class="mx-2">&bull;</span>
+                            <span>June 17, 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article Card 5 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/600x400/1a1a1a/cccccc?text=Electric+Vehicles" alt="Article Image" class="w-full h-48 object-cover object-center">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Electric Vehicle Battery Tech Sees Major Leap in Efficiency</a></h3>
+                        <p class="text-gray-300 text-sm mb-4">Breakthroughs in solid-state batteries promise longer ranges and faster charging times for the next generation of EVs.</p>
+                        <div class="flex items-center text-gray-500 text-xs">
+                            <span>By Sarah Blue</span>
+                            <span class="mx-2">&bull;</span>
+                            <span>June 16, 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article Card 6 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                    <img src="https://placehold.co/600x400/1a1a1a/cccccc?text=Health+Tech" alt="Article Image" class="w-full h-48 object-cover object-center">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Personalized Medicine Driven by AI-Powered Diagnostics</a></h3>
+                        <p class="text-gray-300 text-sm mb-4">AI algorithms are transforming healthcare, enabling more precise diagnoses and tailored treatment plans for individual patients.</p>
+                        <div class="flex items-center text-gray-500 text-xs">
+                            <span>By David Gold</span>
+                            <span class="mx-2">&bull;</span>
+                            <span>June 15, 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Podcasts Section -->
+        <section class="mb-12">
+            <h2 class="text-4xl font-bold mb-6 text-center md:text-left">TechNova Podcasts</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Podcast Card 1 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700 p-6">
+                    <h3 class="text-2xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">The AI Revolution Unpacked</a></h3>
+                    <p class="text-gray-300 text-sm mb-4">An in-depth look at the latest advancements in artificial intelligence and its impact on society, featuring interviews with leading researchers.</p>
+                    <a href="#" class="inline-block bg-gray-800 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded-md transition-colors duration-300">Listen Now</a>
+                </div>
+
+                <!-- Podcast Card 2 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700 p-6">
+                    <h3 class="text-2xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Startup Spotlight: From Garage to Unicorn</a></h3>
+                    <p class="text-gray-300 text-sm mb-4">Interviews with successful startup founders about their journey, challenges, and advice for aspiring entrepreneurs.</p>
+                    <a href="#" class="inline-block bg-gray-800 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded-md transition-colors duration-300">Listen Now</a>
+                </div>
+
+                <!-- Podcast Card 3 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700 p-6">
+                    <h3 class="text-2xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Future of Finance: Decoding Crypto and Blockchain</a></h3>
+                    <p class="text-gray-300 text-sm mb-4">Discussions on the evolving landscape of cryptocurrency, blockchain technology, and decentralized finance.</p>
+                    <a href="#" class="inline-block bg-gray-800 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded-md transition-colors duration-300">Listen Now</a>
+                </div>
+
+                <!-- Podcast Card 4 -->
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700 p-6">
+                    <h3 class="text-2xl font-bold mb-3 leading-tight"><a href="#" class="hover:text-gray-400 transition-colors duration-300">Gadget Gurus: Latest Tech Reviews</a></h3>
+                    <p class="text-gray-300 text-sm mb-4">Weekly reviews of the newest smartphones, wearables, smart home devices, and other cutting-edge gadgets.</p>
+                    <a href="#" class="inline-block bg-gray-800 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded-md transition-colors duration-300">Listen Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-950 text-gray-500 py-8 mt-12">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; 2025 TechNova. All rights reserved. Built with innovation.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="hover:text-white transition-colors duration-300">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors duration-300">Terms of Service</a>
+                <a href="#" class="hover:text-white transition-colors duration-300">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
